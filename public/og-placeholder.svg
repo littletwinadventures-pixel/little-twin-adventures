@@ -1,0 +1,20 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#FFFBF5"/>
+  <circle cx="1020" cy="120" r="180" fill="#CFF1EC"/>
+  <circle cx="190" cy="520" r="220" fill="#FFF0F2"/>
+  <rect x="120" y="140" width="960" height="350" rx="48" fill="#FFFFFF" stroke="#0B1F2A" stroke-opacity="0.08"/>
+  <text x="180" y="260" font-family="ui-serif, Georgia" font-size="64" font-weight="700" fill="#0B1F2A">
+    Little Twin Adventures
+  </text>
+  <text x="180" y="330" font-family="ui-sans-serif, system-ui" font-size="32" fill="#163245">
+    Twin life • Books • Recipes • Gear • Family Adventures
+  </text>
+  <text x="180" y="410" font-family="ui-sans-serif, system-ui" font-size="24" fill="#163245" opacity="0.8">
+    og-placeholder.svg (replace with real artwork)
+  </text>
+  <rect x="180" y="450" width="260" height="64" rx="20" fill="#1F9E97"/>
+  <text x="215" y="492" font-family="ui-sans-serif, system-ui" font-size="22" font-weight="700" fill="#FFFFFF">
+    littletwinadventures.com
+  </text>
+</svg>
+
