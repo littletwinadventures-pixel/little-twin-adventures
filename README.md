@@ -27,3 +27,4 @@ NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_your_key_here
 - Replace Stripe price IDs and implement real Checkout session creation
 - Replace affiliate links with real URLs + tracking
 
+# little-twin-adventures
